@@ -1,0 +1,16 @@
+{
+  "FakerMod:MeleeStance": {
+    "NAME": "近战姿态",
+    "DESCRIPTION": [
+      "你的 #y近战攻击 获得相当于已损失生命 #b10% 的伤害提升。 NL NL 当前伤害提升: #b",
+      " NL 当前治疗量: #g",
+      " NL 已造成伤害: "
+    ]
+  },
+  "FakerMod:RangedStance": {
+    "NAME": "远程姿态",
+    "DESCRIPTION": [
+      "你的 #y远程攻击 改为每点 [E] 消耗 NL #r2 点生命。 NL 退出此 #y姿态 时， NL 抽 #b2 张牌。"
+    ]
+  }
+}

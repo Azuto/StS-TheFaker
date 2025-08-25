@@ -1,0 +1,33 @@
+{
+  "${ModID}:ClassCard": {
+    "NAME": "职阶卡",
+    "FLAVOR": "变身！",
+    "DESCRIPTIONS": [
+      "战斗开始时，将 #yArcher 从者卡 加入你的手牌。",
+      "凭依！"
+    ]
+  },
+  "${ModID}:CommandDeck": {
+    "NAME": "指令卡组",
+    "FLAVOR": "你甚至不是从者，对吧？？",
+    "DESCRIPTIONS": [
+      "本回合每打出 #b3 张 #y指令 ，就将一张 #y额外攻击 加入你的手牌。"
+    ]
+  },
+  "${ModID}:CommandSeal": {
+    "NAME": "令咒",
+    "FLAVOR": "三次绝对命令，请明智地使用它们。",
+    "DESCRIPTIONS": [
+      "使用 #b3 次后消失。 NL 战斗开始时，将 #ySaber 洗入你的抽牌堆。 NL #y右键单击 (每场战斗一次): NL 在手牌中生成 #y令咒 。",
+      "只留下淡淡的痕迹。"
+    ]
+  },
+  "${ModID}:RedPendant": {
+    "NAME": "红色吊坠",
+    "FLAVOR": "未知的救世主留下的遗物。",
+    "DESCRIPTIONS": [
+      "当你要死亡时，改为回复至最大生命的 #b25% (生效一次) 并将 NL #y决意 加入你的牌组。",
+      "吊坠已失去光泽。 NL 然而，你依然 #y决意 坚定。"
+    ]
+  }
+}
