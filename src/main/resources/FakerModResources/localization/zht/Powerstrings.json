@@ -1,0 +1,197 @@
+{
+  "${ModID}:ArcheryPower": {
+    "NAME": "弓術",
+    "DESCRIPTIONS": [
+      "當你打出 #b",
+      " 張 #y遠程 攻擊牌時，回復 #b",
+      " 點生命。",
+      " 張 #y遠程 攻擊牌時，回復 #b",
+      " 點生命。"
+    ]
+  },
+  "${ModID}:ArtsPower": {
+    "NAME": "Arts加成",
+    "DESCRIPTIONS": [
+      "獲得 #b",
+      " 點額外 [E] 。"
+    ]
+  },
+  "${ModID}:AvalonPower": {
+    "NAME": "阿瓦隆",
+    "DESCRIPTIONS": [
+      "抵消本回合所有傷害。"
+    ]
+  },
+  "${ModID}:BusterPower": {
+    "NAME": "Buster加成",
+    "DESCRIPTIONS": [
+      "直到回合結束，攻擊牌額外造成 #b",
+      " 點傷害。"
+    ]
+  },
+  "${ModID}:CharismaPower": {
+    "NAME": "領袖氣質",
+    "DESCRIPTIONS": [
+      "攻擊牌額外造成 #b",
+      " 點傷害。 NL 剩餘 #b",
+      " 回合。",
+      " 回合。"
+    ]
+  },
+  "${ModID}:ChivalryPower": {
+    "NAME": "騎士道",
+    "DESCRIPTIONS": [
+      "當你打出一張 #ySaber 牌時，獲得 #b",
+      " 層 #y多層護甲 。"
+    ]
+  },
+  "${ModID}:DisillusionPower": {
+    "NAME": "魔力",
+    "DESCRIPTIONS": [
+      "在你的回合開始時，獲得 [E] 。"
+    ]
+  },
+  "${ModID}:IdealWhitePower": {
+    "NAME": "理想的白色",
+    "DESCRIPTIONS": [
+      "在你的回合開始時，獲得 [E] 並抽 #b1 張牌。"
+    ]
+  },
+  "${ModID}:IncantationPower": {
+    "NAME": "吟唱詠嘆",
+    "DESCRIPTIONS": [
+      "吟唱段落 #b",
+      " 。 NL 你現在可以打出 #y無限劍制 。吟唱段落 #b"
+    ]
+  },
+  "${ModID}:IndependentActionPower": {
+    "NAME": "單獨行動",
+    "DESCRIPTIONS": [
+      "#y近戰 攻擊回復造成傷害的 #b50% 。 NL 剩餘 #b",
+      " 回合。",
+      " 回合。"
+    ]
+  },
+  "${ModID}:InstallArcherPower": {
+    "NAME": " Archer 憑依",
+    "DESCRIPTIONS": [
+      "#y耐久 。 NL 在你的回合開始時，將 #y僞螺旋劍 加入你的手牌。"
+    ]
+  },
+  "${ModID}:InstinctPower": {
+    "NAME": "直感",
+    "DESCRIPTIONS": [
+      "你的下一次攻擊造成雙倍傷害。"
+    ]
+  },
+  "${ModID}:InvisibleAirPower": {
+    "NAME": "風王結界",
+    "DESCRIPTIONS": [
+      "最大 orb 槽保護。 NL 剩餘 #b",
+      " 回合。",
+      " 回合。"
+    ]
+  },
+  "${ModID}:LastStandPower": {
+    "NAME": "死戰",
+    "DESCRIPTIONS": [
+      "打擊 造成雙倍傷害。 NL #b",
+      "打擊 造成三倍傷害。 NL #b",
+      " 回合。",
+      " 回合。"
+    ]
+  },
+  "${ModID}:ManaBurstPower": {
+    "NAME": "魔力放出",
+    "DESCRIPTIONS": [
+      "增加 #b1 個最大 orb 槽。 NL 剩餘 #b",
+      " 回合。",
+      " 回合。"
+    ]
+  },
+  "${ModID}:ManaLinkPower": {
+    "NAME": "魔力鏈接",
+    "DESCRIPTIONS": [
+      "最大 [E] 增加 #b",
+      " 。 NL 剩餘 #b",
+      " 回合。",
+      " 回合。"
+    ]
+  },
+  "${ModID}:OriginBulletPower": {
+    "NAME": "起源彈射擊",
+    "DESCRIPTIONS": [
+      "被 #y起源彈 擊中。"
+    ]
+  },
+  "${ModID}:QuickPower": {
+    "NAME": "Quick加成",
+    "DESCRIPTIONS": [
+      "本回合你的第一次攻擊額外造成 #b",
+      " 點傷害。"
+    ]
+  },
+  "${ModID}:QuickPowerInactive": {
+    "NAME": "Quick加成",
+    "DESCRIPTIONS": [
+      "下回合，你的第一次攻擊額外造成 #b",
+      " 點傷害。"
+    ]
+  },
+  "${ModID}:SummonSaberPower": {
+    "NAME": "從者 Saber",
+    "DESCRIPTIONS": [
+      "在你的回合開始時，用 #yAP 填滿你的 Orb 槽並抽 #b3 張牌。 NL 受到攻擊傷害會減少 #b1 個 Orb 槽。"
+    ]
+  },
+  "${ModID}:SwordBarrelPower": {
+    "NAME": "劍制",
+    "DESCRIPTIONS": [
+      "#y耐久 。 NL 當你打出一張技能牌時， #y投影 #y劍舞",
+      " #y劍舞",
+      " #y劍舞+"
+    ]
+  },
+  "${ModID}:TraceOnPower": {
+    "NAME": "魔術回路",
+    "DESCRIPTIONS": [
+      "#y追蹤 投影 升級後的普通牌。",
+      "(可滾動 UI) NL #y追蹤 投影 普通和罕見牌。",
+      "(可滾動 UI) NL #y追蹤 投影 升級後的普通和罕見牌。",
+      "(可滾動 UI) NL #y追蹤 投影 普通、罕見和稀有牌。",
+      "(可滾動 UI) NL #y追蹤 投影 升級後的普通、罕見和稀有牌。"
+    ]
+  },
+  "${ModID}:TriggerOffPower": {
+    "NAME": "觸發器，關閉",
+    "DESCRIPTIONS": [
+      "每當你打出一張 #y投影 牌時，獲得 #b1 層 #y魔術回路 。"
+    ]
+  },
+  "${ModID}:UBWAPower": {
+    "NAME": "固有結界",
+    "DESCRIPTIONS": [
+      "每當你打出一張非投影的攻擊牌時， #y投影 一張隨機牌。"
+    ]
+  },
+  "${ModID}:UBWBPower": {
+    "NAME": "固有結界",
+    "DESCRIPTIONS": [
+      "每當你打出一張 #y投影 牌時，獲得 [E] 並抽 #b1 張牌。"
+    ]
+  },
+  "${ModID}:UBWCPower": {
+    "NAME": "固有結界",
+    "DESCRIPTIONS": [
+      "每當你打出一張非投影的牌時， #y投影 #y劍舞 。"
+    ]
+  },
+  "${ModID}:WithstandPainPower": {
+    "NAME": "忍受痛苦",
+    "DESCRIPTIONS": [
+      "#y耐久 。 NL 每當你失去生命時， #y投影",
+      " #y劍",
+      " #y劍+"
+    ]
+  }
+}

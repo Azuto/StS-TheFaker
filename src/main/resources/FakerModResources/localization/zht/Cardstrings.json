@@ -1,0 +1,467 @@
+{
+  "${ModID}:Strike": {
+    "NAME": " 打擊 ",
+    "DESCRIPTION": "造成 !D! 點傷害。"
+  },
+  "${ModID}:Defend": {
+    "NAME": " 防御 ",
+    "DESCRIPTION": "獲得 !B! 點 格擋 。"
+  },
+  "${ModID}:Arts": {
+    "NAME": "Arts",
+    "DESCRIPTION": "造成 !D! 點傷害並獲得 !B! 點 格擋 。 NL NL fakermod:First_Command: NL 下回合，獲得 !M! [E]"
+  },
+  "${ModID}:Buster": {
+    "NAME": "Buster",
+    "DESCRIPTION": "NL 造成 !D! 點傷害。 NL NL fakermod:First_Command: NL 本回合攻擊牌額外造成 !M! 點傷害。"
+  },
+  "${ModID}:Quick": {
+    "NAME": "Quick",
+    "DESCRIPTION": "NL 造成 !D! 點傷害。 NL NL fakermod:First_Command: NL 下回合，你的第一次攻擊額外造成 !${ModID}:m2! 點傷害。"
+  },
+  "${ModID}:Arrival": {
+    "NAME": "抵達",
+    "DESCRIPTION": "不可被打出。 NL 當被抽到時，獲得 NL !M! 點 力量 和 敏捷 。"
+  },
+  "${ModID}:BraveShine": {
+    "NAME": "勇者之光",
+    "DESCRIPTION": "不可被打出。 NL 當被抽到時， NL 獲得 [E] [E] NL fakermod:回響 *吟唱。",
+    "UPGRADE_DESCRIPTION": "不可被打出。 NL 當被抽到時， NL 獲得 [E] [E] NL fakermod:回響 *追蹤 *開。"
+  },
+  "${ModID}:Disillusion": {
+    "NAME": "幻象",
+    "DESCRIPTION": "獲得 !M! 點 敏捷 。 NL 在你的回合開始時，獲得 [E]"
+  },
+  "${ModID}:ExtraAttack": {
+    "NAME": "額外攻擊",
+    "DESCRIPTION": "虛無 。 NL 造成 !D! 點傷害。 NL 獲得 !M! 點 敏捷 。 NL fakermod:淨化。"
+  },
+  "${ModID}:GradationAir": {
+    "NAME": "僞螺旋劍",
+    "DESCRIPTION": "虛無 。 NL fakermod:投影 一張牌。 NL fakermod:淨化。"
+  },
+  "${ModID}:Ideals": {
+    "NAME": "理想",
+    "DESCRIPTION": "獲得 !M! 點 敏捷 。",
+    "UPGRADE_DESCRIPTION": "獲得 !M! 點 敏捷 。 NL fakermod:變換爲 *決意。"
+  },
+  "${ModID}:IdealWhite": {
+    "NAME": "理想的白色",
+    "DESCRIPTION": "在你的回合開始時，獲得 [E] NL 並抽 1 張牌。",
+    "UPGRADE_DESCRIPTION": "在你的回合開始時，獲得 [E] NL 並抽 1 張牌。 NL fakermod:變換爲 *鋼鐵意志。"
+  },
+  "${ModID}:InstallArcher": {
+    "NAME": "",
+    "DESCRIPTION": "獲得 !M! fakermod:耐久。 NL NL 失去 1 點最大生命。 NL 在你的回合開始時，將 *僞螺旋劍 加入你的手牌。 NL 保留。",
+    "EXTENDED_DESCRIPTION": [
+      "憑依。",
+      "這會殺死我。"
+    ]
+  },
+  "${ModID}:LastStardust": {
+    "NAME": "最後的星塵",
+    "DESCRIPTION": "不可被打出。 NL 當被抽到時，獲得 NL !M! 點 力量 並回復 !${ModID}:m2! 點生命。"
+  },
+  "${ModID}:MindOfSteel": {
+    "NAME": "鋼鐵意志",
+    "DESCRIPTION": "不可被打出。 NL 當被抽到時，fakermod:回響 *理想的白色。將所有 *追蹤 替換爲 *追蹤 異化 然後 fakermod:淨化。"
+  },
+  "${ModID}:Resolution": {
+    "NAME": "決意",
+    "DESCRIPTION": "獲得 !M! 點 敏捷 、 荊棘 和 人工制品 。",
+    "UPGRADE_DESCRIPTION": "獲得 !M! 點 敏捷 、 荊棘 和 人工制品 。 NL fakermod:變換爲 *抵達。"
+  },
+  "${ModID}:TraceAlter": {
+    "NAME": "追蹤 異化",
+    "DESCRIPTION": "fakermod:投影 一張牌。"
+  },
+  "${ModID}:TsumukariMuramasa": {
+    "NAME": "無元劍制 村正",
+    "DESCRIPTION": "對所有敵人造成 !D! 點 fakermod:真實傷害。 NL 本場戰鬥中每有一張被 消耗 的牌，就額外造成 !M! 點傷害。 NL 消耗 。"
+  },
+  "${ModID}:UBW_A": {
+    "NAME": "無限劍制",
+    "DESCRIPTION": "fakermod:投影 NL *無限劍爆。 NL NL fakermod:固有結界: 每當你打出非投影的攻擊牌時，fakermod:投影 一張隨機 0 耗能牌。 NL",
+    "EXTENDED_DESCRIPTION": [
+      "我的一生都是無限劍制！"
+    ]
+  },
+  "${ModID}:UBW_B": {
+    "NAME": "無限劍制",
+    "DESCRIPTION": "fakermod:投影 NL *雪下的誓言。 NL NL fakermod:固有結界: 每當你打出一張 fakermod:投影 牌時， NL 抽 1 張牌並獲得 [E] NL",
+    "EXTENDED_DESCRIPTION": [
+      "我的全身仍是無限劍制...！"
+    ]
+  },
+  "${ModID}:UBW_C": {
+    "NAME": "無限劍制",
+    "DESCRIPTION": "fakermod:投影 NL *無限劍舞。 NL NL fakermod:固有結界: 每當你打出一張非投影的牌時，fakermod:投影 *劍舞。 NL",
+    "EXTENDED_DESCRIPTION": [
+      "故如我祈求，無限劍制。"
+    ]
+  },
+  "${ModID}:ULW": {
+    "NAME": "無限失制",
+    "DESCRIPTION": "保留 & fakermod:投影。 NL 僅對 *起源彈 的目標可用。造成 !D! 點 fakermod:真實傷害。你的抽牌堆中每有一張牌就重復一次。",
+    "EXTENDED_DESCRIPTION": [
+      "故如我祈求，無限失制...！"
+    ]
+  },
+  "${ModID}:Arrow": {
+    "NAME": "箭",
+    "DESCRIPTION": "fakermod:投影 & 虛無 。 NL 造成 !D! 點傷害。 NL 致命，獲得 [E] 並 fakermod:投影 1 張 *箭。"
+  },
+  "${ModID}:BladeDance": {
+    "NAME": "劍舞",
+    "DESCRIPTION": "虛無 & fakermod:投影。 NL 隨機造成 !D! 點傷害 1-3 次。 NL 抽 1 張牌"
+  },
+  "${ModID}:Bow": {
+    "NAME": "弓",
+    "DESCRIPTION": "fakermod:投影。 NL 獲得 !B! 點 格擋 。 NL fakermod:投影 *箭。",
+    "UPGRADE_DESCRIPTION": "fakermod:投影。 NL 獲得 !B! 點 格擋 。 NL fakermod:投影 [#78F200]箭+。"
+  },
+  "${ModID}:Caladbolg": {
+    "NAME": "僞·螺旋劍 II",
+    "DESCRIPTION": "fakermod:投影。 NL 對所有敵人造成 !D! 點傷害。"
+  },
+  "${ModID}:Hrunting": {
+    "NAME": "赤原獵犬",
+    "DESCRIPTION": "fakermod:投影。 NL 對隨機敵人造成 !D! 點傷害 !M! 次。"
+  },
+  "${ModID}:KanshouBakuya": {
+    "NAME": "幹將莫邪",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害兩次。"
+  },
+  "${ModID}:KanshouBakuyaAlter": {
+    "NAME": "幹將莫邪\n 異化",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害兩次。 NL 進入 fakermod:近戰。"
+  },
+  "${ModID}:KanshouBakuyaCombined": {
+    "NAME": "幹將莫邪\n 結合",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害。 NL 退出你的 姿態。"
+  },
+  "${ModID}:KanshouBakuyaOveredge": {
+    "NAME": "幹將莫邪\n 過載",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害兩次。 NL 本場戰鬥中每打出一張 *幹將 [#efc851]& *莫邪，就額外造成 !M! 點傷害。"
+  },
+  "${ModID}:KanshouBakuyaRevolver": {
+    "NAME": "幹將莫邪\n 左輪",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害兩次。 NL 進入 fakermod:遠程。"
+  },
+  "${ModID}:Katana": {
+    "NAME": "武士刀",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點 fakermod:真實傷害。 NL 消耗 。"
+  },
+  "${ModID}:NineLives": {
+    "NAME": "射殺百頭",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害 9 次。"
+  },
+  "${ModID}:OathUnderSnow": {
+    "NAME": "雪下的誓言",
+    "DESCRIPTION": "保留 & fakermod:投影。 NL 消耗 你的抽牌堆。 NL 你的 消耗 堆中每有一張牌，就在你的抽牌堆中 fakermod:投影 一張 *劍舞 然後抽 1 張牌。 NL 結束 fakermod:固有結界。"
+  },
+  "${ModID}:OriginBullet": {
+    "NAME": "起源彈",
+    "DESCRIPTION": "fakermod:投影。 NL fakermod:回響 *吟唱。 NL 造成 !D! 點傷害。 NL 如果你造成了未被 格擋 的傷害，fakermod:project *無限失制。",
+    "UPGRADE_DESCRIPTION": "fakermod:投影。 NL fakermod:回響 *吟唱。 造成 !D! 點傷害。 NL 如果你造成了未被 格擋 的傷害，fakermod:project *無限失制+。"
+  },
+  "${ModID}:ProjectedCaliburn": {
+    "NAME": "Caliburn",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害。 NL 獲得 !M! 層 脆弱。",
+    "UPGRADE_DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害。"
+  },
+  "${ModID}:ProjectedExcalibur": {
+    "NAME": "Excalibur",
+    "DESCRIPTION": "fakermod:投影 & 保留。 NL 對所有敵人造成 !D! 點傷害。 NL 如果你沒有 fakermod:Saber，下回合死亡。"
+  },
+  "${ModID}:RhoAias": {
+    "NAME": "熾天覆七重圓環",
+    "DESCRIPTION": "fakermod:投影。 NL 獲得 !B! 點 格擋 !M! 次。"
+  },
+  "${ModID}:RuleBreaker": {
+    "NAME": "萬符必應破戒",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害。 NL 移除非首領目標的所有 格擋 和增益效果。"
+  },
+  "${ModID}:Sword": {
+    "NAME": "劍",
+    "DESCRIPTION": "fakermod:投影。 NL 造成 !D! 點傷害。 NL 獲得 !B! 點 格擋 。"
+  },
+  "${ModID}:UnlimitedBladeBurst": {
+    "NAME": "無限劍爆",
+    "DESCRIPTION": "保留 & fakermod:投影。 NL 造成 !D! 點傷害。 NL 本場戰鬥中每打出一張 fakermod:投影 牌，就額外造成 !M! 點傷害。 NL 結束 fakermod:固有結界。"
+  },
+  "${ModID}:UnlimitedBladeDance": {
+    "NAME": "無限劍舞",
+    "DESCRIPTION": "保留 & fakermod:投影。 NL 隨機對所有敵人造成 !D! 點傷害 5-10 次。 NL 結束 fakermod:固有結界。"
+  },
+  "${ModID}:Charisma": {
+    "NAME": "領袖氣質",
+    "DESCRIPTION": "攻擊牌額外造成 !M! 點傷害，持續 3 回合。 NL 消耗 。"
+  },
+  "${ModID}:Chivalry": {
+    "NAME": "騎士道",
+    "DESCRIPTION": "每當你打出一張 fakermod:Saber 牌時，獲得 !M! 層 *多層護甲 。"
+  },
+  "${ModID}:CommandSealCard": {
+    "NAME": "令咒",
+    "DESCRIPTION": "如果你尚未召喚 fakermod:Saber，則召喚之。 NL 選擇並將 4 張牌中的 1 張加入你的手牌。 NL 本回合將其耗能設爲 0。"
+  },
+  "${ModID}:DragonsCore": {
+    "NAME": "龍之核心",
+    "DESCRIPTION": "將 !M! 張 *Buster 加入你的手牌。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "將 !M! 張 [#78F200]Buster+ 加入你的手牌。 NL 消耗 。"
+  },
+  "${ModID}:Excalibur": {
+    "NAME": "Excalibur",
+    "DESCRIPTION": "對 NL 所有敵人造成 !D! 點傷害。"
+  },
+  "${ModID}:Instinct": {
+    "NAME": "直感",
+    "DESCRIPTION": "你的下一次攻擊造成雙倍傷害。"
+  },
+  "${ModID}:InvisibleAir": {
+    "NAME": "風王結界",
+    "DESCRIPTION": "在 3 回合內，受到攻擊傷害時不會失去 orb 槽"
+  },
+  "${ModID}:ManaBurst": {
+    "NAME": "魔力放出",
+    "DESCRIPTION": "獲得 !M! 個 orb 槽，持續 NL 3 回合。 充能 !M! AP。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "獲得 !M! 個 orb 槽，持續 NL 3 回合。 充能 !M! AP。 NL 消耗 。"
+  },
+  "${ModID}:ManaTransfer": {
+    "NAME": "魔力傳輸",
+    "DESCRIPTION": "獲得 X 個 orb 槽。",
+    "UPGRADE_DESCRIPTION": "獲得 X + !M! 個 orb 槽。"
+  },
+  "${ModID}:SaberArts": {
+    "NAME": "Arts",
+    "DESCRIPTION": "造成 !D! 點傷害並獲得 !B! 點 格擋 。 NL NL fakermod:First_Command: NL 下回合，獲得 !M! [E]"
+  },
+  "${ModID}:SaberBuster": {
+    "NAME": "Buster",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL NL fakermod:First_Command: NL 本回合攻擊牌額外造成 !M! 點傷害。"
+  },
+  "${ModID}:SaberQuick": {
+    "NAME": "Quick",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL NL fakermod:First_Command: NL 下回合，你的第一次攻擊額外造成 !${ModID}:m2! 點傷害。"
+  },
+  "${ModID}:ShiningPath": {
+    "NAME": "光輝之路",
+    "DESCRIPTION": "獲得 1 個 orb 槽並將 *Excalibur 洗入你的抽牌堆。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "獲得 1 個 orb 槽並將 [#78F200]Excalibur+ 洗入你的抽牌堆。 NL 消耗 。"
+  },
+  "${ModID}:StrikeAir": {
+    "NAME": "風王鐵槌",
+    "DESCRIPTION": "造成 !D! 點傷害，然後對所有敵人施加 !M! 層 易傷 。"
+  },
+  "${ModID}:SummonSaber": {
+    "NAME": "",
+    "DESCRIPTION": "獲得 3 個 orb 槽。 NL 將 10 張 fakermod:Saber 牌洗入你的抽牌堆。 NL 在你的回合開始時，完全充能 fakermod:AP 並抽 3 張牌。 NL NL ."
+  },
+  "${ModID}:Archery": {
+    "NAME": "弓術",
+    "DESCRIPTION": "本回合每當你打出 !M! 張 #y遠程 攻擊牌時，回復 !${ModID}:m2! 點生命。"
+  },
+  "${ModID}:Avalon": {
+    "NAME": "阿瓦隆",
+    "DESCRIPTION": "抵消本回合所有傷害。如果你有 fakermod:Saber，回復 !${ModID}:m2! 點生命。 NL 消耗 。"
+  },
+  "${ModID}:AzothSword": {
+    "NAME": "水銀劍",
+    "DESCRIPTION": "保留。 消耗。 NL 造成 !D! 點傷害。 NL 本場戰鬥中每有一點未使用的能量，就額外造成 !M! 點傷害。",
+    "UPGRADE_DESCRIPTION": "固有。 保留。 消耗。 NL 造成 !D! 點傷害。 NL 本場戰鬥中每有一點未使用的能量，就額外造成 !M! 點傷害。"
+  },
+  "${ModID}:BladeBurst": {
+    "NAME": "劍爆",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 本場戰鬥中每打出一張 fakermod:投影 牌，就額外造成 !M! 點傷害。"
+  },
+  "${ModID}:BlessedKatana": {
+    "NAME": "祝福武士刀",
+    "DESCRIPTION": "造成 !D! 點 fakermod:真實傷害。 NL 獲得 !M! 層 再生 。 NL 消耗 。"
+  },
+  "${ModID}:Caliburn": {
+    "NAME": "Caliburn",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 如果你沒有 fakermod:Saber， 消耗 。"
+  },
+  "${ModID}:CursedKatana": {
+    "NAME": "詛咒武士刀",
+    "DESCRIPTION": "失去 !M! 點生命。 NL 造成 !D! 點 fakermod:真實傷害。 NL 消耗 。"
+  },
+  "${ModID}:Dash": {
+    "NAME": "衝刺",
+    "DESCRIPTION": "抽 !M! 張牌。"
+  },
+  "${ModID}:DestructiveKatana": {
+    "NAME": "破壞武士刀",
+    "DESCRIPTION": "消耗 你抽牌堆中的一張隨機牌。 NL 造成 !D! 點 fakermod:真實傷害。"
+  },
+  "${ModID}:DoubleLinkedCraneWings": {
+    "NAME": "鶴翼三連",
+    "DESCRIPTION": "fakermod:投影 !M! 張 *幹將 [#efc851]& *莫邪。",
+    "UPGRADE_DESCRIPTION": "fakermod:投影 !M! 張 *幹將 [#efc851]& *莫邪。"
+  },
+  "${ModID}:FollowUpStrike": {
+    "NAME": "追擊打擊",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 獲得 !M! 點 荊棘 並抽 1 張牌。"
+  },
+  "${ModID}:Forge": {
+    "NAME": "鍛造",
+    "DESCRIPTION": "消耗 你手牌中的一張牌。 NL 生成一張隨機武士刀牌。"
+  },
+  "${ModID}:GlassHeart": {
+    "NAME": "玻璃心",
+    "DESCRIPTION": "獲得 !${ModID}:m2! 點 力量 和 脆弱 。",
+    "UPGRADE_DESCRIPTION": "獲得 !${ModID}:m2! 點 力量 。"
+  },
+  "${ModID}:Incantation": {
+    "NAME": "吟唱",
+    "DESCRIPTION": "fakermod:吟唱。 NL fakermod:回響 [#efc851]追蹤, *分形。",
+    "EXTENDED_DESCRIPTION": [
+      "此身爲劍所成。",
+      "鋼鐵爲身，而火焰爲血。",
+      "手制之劍已達千餘。",
+      "不爲死所知。【未曾一次敗北】",
+      "亦不爲生所知。【未嘗得一知己】",
+      "曾承受痛苦創造諸多武器。",
+      "然而，留下的只有虛無。",
+      "故如我祈求，無限劍制。",
+      "此身，定爲無限之劍所成。"
+    ]
+  },
+  "${ModID}:IndependentAction": {
+    "NAME": "單獨行動",
+    "DESCRIPTION": "生命值減半。本回合 fakermod:近戰 攻擊回復造成傷害的 50% 。 NL 進入 fakermod:近戰。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "生命值減半。 !M! 回合內 fakermod:近戰 攻擊回復造成傷害的 50% 。進入 fakermod:近戰。 NL 消耗 。"
+  },
+  "${ModID}:LastStand": {
+    "NAME": "死戰",
+    "DESCRIPTION": "失去 3 點生命。 NL 將一張 *打擊 加入你的手牌。 NL 3 回合內， *打擊 造成雙倍傷害。",
+    "UPGRADE_DESCRIPTION": "失去 3 點生命。 NL 將一張 *打擊 加入你的手牌。 NL 3 回合內， *打擊 造成三倍傷害。"
+  },
+  "${ModID}:LinkShot": {
+    "NAME": "鏈接射擊",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 如果敵人 *不 *打算攻擊，施加 !M! 層 易傷 。"
+  },
+  "${ModID}:Lunch": {
+    "NAME": "午餐",
+    "DESCRIPTION": "虛無 。 NL 回復 !M! 點生命。 NL 消耗 。"
+  },
+  "${ModID}:ManaLink": {
+    "NAME": "魔力鏈接",
+    "DESCRIPTION": "下回合獲得 X [E]，持續 !M! 回合。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "下回合獲得 X [E]，持續 !M! 回合。 NL 消耗 。"
+  },
+  "${ModID}:MapoTofu": {
+    "NAME": "麻婆豆腐",
+    "DESCRIPTION": "虛無 。 NL 回復 !M! 點生命。將 1 張 *燒傷 洗入你的抽牌堆。"
+  },
+  "${ModID}:MetalShield": {
+    "NAME": "金屬護盾",
+    "DESCRIPTION": "僅當你沒有 格擋 時才能打出。 NL 獲得 !B! 點 格擋 。 NL 本回合你不能獲得 格擋 。"
+  },
+  "${ModID}:MetalSword": {
+    "NAME": "金屬劍",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 抽 !M! 張攻擊牌。"
+  },
+  "${ModID}:MightyChain": {
+    "NAME": "強力鏈",
+    "DESCRIPTION": "將 0 耗能的 *Quick、 *Arts 和 *Buster 加入你的手牌。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "將 0 耗能的 [#78F200]Quick+、 [#78F200]Arts+ 和 [#78F200]Buster+ 加入你的手牌。 NL 消耗 。"
+  },
+  "${ModID}:MindsEye": {
+    "NAME": "心眼",
+    "DESCRIPTION": "從你的抽牌堆中將一張牌加入你的手牌。 NL 進入 fakermod:遠程。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "進入 fakermod:遠程。 NL 從你的抽牌堆中將一張牌加入你的手牌。"
+  },
+  "${ModID}:MyoujingiriMuramasa": {
+    "NAME": "妙法村正千子村正",
+    "DESCRIPTION": "造成 !D! 點 fakermod:真實傷害。 NL 本場戰鬥中每有一張被 消耗 的牌，就額外造成 !M! 點傷害。",
+    "UPGRADE_DESCRIPTION": "被 *消耗 時，將此牌返回你的手牌。 NL 造成 !D! 點 fakermod:真實傷害。本場戰鬥中每有一張被 消耗 的牌，就額外造成 !M! 點傷害。"
+  },
+  "${ModID}:NineLivesBladeWorks": {
+    "NAME": "射殺百頭·劍制",
+    "DESCRIPTION": "消耗 你的手牌。 NL fakermod:投影 一張 0 耗能 NL *射殺百頭。 NL *魔術回路 每有 1 層減少 1 點耗能。",
+    "UPGRADE_DESCRIPTION": "消耗 你的手牌。 NL fakermod:投影 一張 0 耗能 NL [#78F200]射殺百頭+。 NL *魔術回路 每有 1 層減少 1 點耗能。"
+  },
+  "${ModID}:OriginlessCreationOfSwords": {
+    "NAME": "無元劍制",
+    "DESCRIPTION": "消耗 你的棄牌堆。在你的手牌中生成 *無元劍制 村正。 NL 消耗 。"
+  },
+  "${ModID}:PaperShield": {
+    "NAME": "紙護盾",
+    "DESCRIPTION": "獲得 !B! 點 格擋 。 消耗 。"
+  },
+  "${ModID}:PaperSword": {
+    "NAME": "紙劍",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 當你造成傷害時，改變敵人的意圖。 NL 消耗 。"
+  },
+  "${ModID}:PurifyingKatana": {
+    "NAME": "淨化武士刀",
+    "DESCRIPTION": "消耗 你棄牌堆中的一張隨機牌。 NL 造成 !D! 點 fakermod:真實傷害。 NL 移除你所有的減益效果。"
+  },
+  "${ModID}:Recollection": {
+    "NAME": "回憶",
+    "DESCRIPTION": "抽 !M! 張牌。",
+    "UPGRADE_DESCRIPTION": "抽 !M! 張牌。 NL fakermod:變換爲 *理想。"
+  },
+  "${ModID}:RapidStrike": {
+    "NAME": "迅捷打擊",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 如果你在本場戰鬥中使用過 *打擊，則耗能爲 0。"
+  },
+  "${ModID}:Reload": {
+    "NAME": "重裝",
+    "DESCRIPTION": "消耗 你的手牌，然後抽等量的牌。 NL 消耗 。",
+    "UPGRADE_DESCRIPTION": "保留。 NL 消耗 你的手牌，然後抽等量的牌。 NL 消耗 。"
+  },
+  "${ModID}:Strengthen": {
+    "NAME": "強化",
+    "DESCRIPTION": "在本場戰鬥中 升級 你手牌中的一張牌。",
+    "UPGRADE_DESCRIPTION": "在本場戰鬥中 升級 你手牌中的所有牌。"
+  },
+  "${ModID}:SteelBody": {
+    "NAME": "鋼鐵之軀",
+    "DESCRIPTION": "獲得 !B! 點 格擋 和 NL !M! 點 荊棘 。"
+  },
+  "${ModID}:SwordBarrel": {
+    "NAME": "劍制",
+    "DESCRIPTION": "獲得 !M! fakermod:耐久: NL 當你打出一張技能牌時，fakermod:project *劍舞。",
+    "UPGRADE_DESCRIPTION": "獲得 !M! fakermod:耐久: NL 當你打出一張技能牌時，fakermod:project [#78F200]劍舞+。"
+  },
+  "${ModID}:Trace": {
+    "NAME": "追蹤",
+    "DESCRIPTION": "fakermod:投影 一張牌。"
+  },
+  "${ModID}:TraceFractal": {
+    "NAME": "追蹤, 分形",
+    "DESCRIPTION": "fakermod:投影 一張罕見牌。",
+    "UPGRADE_DESCRIPTION": "fakermod:投影 一張罕見牌。 NL 本回合將其耗能設爲 0。"
+  },
+  "${ModID}:TraceOn": {
+    "NAME": "追蹤 開",
+    "DESCRIPTION": "獲得 fakermod:魔術回路 (1/5)。 NL *追蹤 fakermod:投影 [#78F200]普通+ 牌。",
+    "EXTENDED_DESCRIPTION": [
+      "獲得 fakermod:魔術回路 (2/5)。 NL *追蹤 fakermod:投影 [#78F200]普通+ 和罕見牌。 NL 可以被 升級。",
+      "獲得 fakermod:魔術回路 (3/5)。 NL *追蹤 fakermod:投影 [#78F200]普通+ 和罕見牌。 NL 可以被 升級。",
+      "獲得 fakermod:魔術回路 (4/5)。 NL *追蹤 fakermod:投影 [#78F200]普通+、 [#78F200]罕見+ 和稀有牌。 NL 可以被 升級。",
+      "獲得 fakermod:魔術回路 (5/5)。 NL *追蹤 fakermod:投影 [#78F200]普通+、 [#78F200]罕見+ 和 [#78F200]稀有+ 牌。"
+    ]
+  },
+  "${ModID}:TriggerOff": {
+    "NAME": "觸發器 關",
+    "DESCRIPTION": "每當你打出一張 fakermod:投影 牌時，獲得 fakermod:魔術回路 (1/5)。"
+  },
+  "${ModID}:TrapShot": {
+    "NAME": "陷阱射擊",
+    "DESCRIPTION": "造成 !D! 點傷害。 NL 如果敵人 *打算攻擊，施加 !M! 層 虛弱 。"
+  },
+  "${ModID}:TripleLinkedCraneWings": {
+    "NAME": "鶴翼三連",
+    "DESCRIPTION": "fakermod:投影 !M! NL *幹將 [#efc851]& *莫邪。",
+    "UPGRADE_DESCRIPTION": "fakermod:投影 !M! NL *幹將 [#efc851]& *莫邪 和 !D! NL *幹將 [#efc851]& *莫邪 *過載。"
+  },
+  "${ModID}:WithstandPain": {
+    "NAME": "忍受痛苦",
+    "DESCRIPTION": "獲得 !M! fakermod:耐久。 NL 每當你失去生命時，fakermod:project *劍。",
+    "UPGRADE_DESCRIPTION": "獲得 !M! fakermod:耐久。 NL 每當你失去生命時，fakermod:project [#78F200]劍+"
+  }
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "PROPER_NAME": "AP - 行动点数",
+    "NAMES": [
+      "AP",
+      "AP_",
+      "ap"
+    ],
+    "DESCRIPTION": "使用 Saber 牌所需的资源。 NL 每当你消耗 AP 时，抽 #b1 张牌。"
+  },
+  {
+    "PROPER_NAME": "异化",
+    "NAMES": [
+      "Alter",
+      "alter",
+      "altered"
+    ],
+    "DESCRIPTION": "在下场战斗中将此牌变换为另一张牌。"
+  },
+  {
+    "PROPER_NAME": "吟唱",
+    "NAMES": [
+      "Incantation",
+      "Chant",
+      "chant"
+    ],
+    "DESCRIPTION": "此牌的效果会在每次被打出后改变。 NL 完成七段咏唱以释放一张强大的牌。"
+  },
+  {
+    "PROPER_NAME": "净化",
+    "NAMES": [
+      "Cleanse",
+      "cleanse"
+    ],
+    "DESCRIPTION": "移除所有增益和减益效果。"
+  },
+  {
+    "PROPER_NAME": "指令",
+    "NAMES": [
+      "Command",
+      "Command:"
+    ],
+    "DESCRIPTION": "本回合每打出 #b3 张 #y指令 ，就将一张 #y额外攻击 加入你的手牌。"
+  },
+  {
+    "PROPER_NAME": "回响",
+    "NAMES": [
+      "Echo",
+      "echo"
+    ],
+    "DESCRIPTION": "使用被回响牌的效果。"
+  },
+  {
+    "PROPER_NAME": "耐久",
+    "NAMES": [
+      "Endurance",
+      "endurance"
+    ],
+    "DESCRIPTION": "受到攻击伤害会使 #y耐久 减少 #b1 。 NL 当 #y耐久 降至 #b0 时，失去所有相关效果。"
+  },
+  {
+    "PROPER_NAME": "首张指令",
+    "NAMES": [
+      "First Command",
+      "First_Command",
+      "first_command"
+    ],
+    "DESCRIPTION": "若本回合最先打出，则获得额外效果。"
+  },
+  {
+    "PROPER_NAME": "魔术回路",
+    "NAMES": [
+      "Magic Circuits",
+      "Magic_Circuits",
+      "magic_circuits"
+    ],
+    "DESCRIPTION": "根据升级次数， #y追踪 会投影出更高稀有度的升级后卡牌。"
+  },
+  {
+    "PROPER_NAME": "近战",
+    "NAMES": [
+      "Melee",
+      "melee"
+    ],
+    "DESCRIPTION": "在此 #y姿态 下， #y近战攻击 额外造成相当于你已损失生命 #b10% 的伤害。"
+  },
+  {
+    "PROPER_NAME": "投影",
+    "NAMES": [
+      "Projected",
+      "projected",
+      "Project",
+      "project",
+      "projects"
+    ],
+    "DESCRIPTION": "在你的手牌中生成一张牌，该牌在使用后会被 #y移除 。"
+  },
+  {
+    "PROPER_NAME": "移除",
+    "NAMES": [
+      "Purge",
+      "purge",
+      "purged"
+    ],
+    "DESCRIPTION": "在本场战斗中被移出战场。"
+  },
+  {
+    "PROPER_NAME": "远程",
+    "NAMES": [
+      "Range",
+      "range",
+      "Ranged",
+      "ranged"
+    ],
+    "DESCRIPTION": "在此 #y姿态 下， #y远程攻击 改为每点原始耗能 #r消耗 #r2 点生命。 NL NL 退出此 #y姿态 时， NL 抽 #b2 张牌。"
+  },
+  {
+    "PROPER_NAME": "固有结界",
+    "NAMES": [
+      "Reality Marble",
+      "Reality_Marble",
+      "reality_marble"
+    ],
+    "DESCRIPTION": "进入一个拥有改变战局效果的强大状态。"
+  },
+  {
+    "PROPER_NAME": "Saber",
+    "NAMES": [
+      "Saber",
+      "saber"
+    ],
+    "DESCRIPTION": "获得使用 Saber 牌的能力和权限。 NL 受到攻击伤害时减少 #b1 个 Orb 槽。 NL 当 Orb 槽降至 #b0 时，失去 Saber。"
+  },
+  {
+    "PROPER_NAME": "真实伤害",
+    "NAMES": [
+      "True damage",
+      "true damage",
+      "true_damage",
+      "True_damage"
+    ],
+    "DESCRIPTION": "造成的伤害无视 格挡 和攻击触发效果。"
+  }
+]
